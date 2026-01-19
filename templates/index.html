@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personalized Financial Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Flask-safe CSS link -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Personalized Financial Planner</h1>
+
+    <form id="planner-form">
+
+      <!-- Age -->
+      <label for="age">Your Age:</label>
+      <input type="number" id="age" name="age" min="16" max="80" required>
+
+      <!-- Work Type -->
+      <label for="work-type">Work Type:</label>
+      <select id="work-type" name="work-type" required>
+        <option value="">Select your work type</option>
+        <option>Job</option>
+        <option>Business</option>
+        <option>Trader</option>
+        <option>Influencer</option>
+        <option>Student</option>
+        <option>Retired</option>
+        <option>Other</option>
+      </select>
+
+      <!-- Currency -->
+      <label for="currency">Preferred Currency:</label>
+      <select id="currency" name="currency" required>
+        <option value="">Select currency</option>
+        <option value="USD">USD ($) – United States</option>
+        <option value="EUR">EUR (€) – Eurozone</option>
+        <option value="INR">INR (₹) – India</option>
+        <option value="GBP">GBP (£) – United Kingdom</option>
+        <option value="JPY">JPY (¥) – Japan</option>
+        <option value="AUD">AUD ($) – Australia</option>
+        <option value="CAD">CAD ($) – Canada</option>
+        <option value="CHF">CHF (Fr) – Switzerland</option>
+        <option value="CNY">CNY (¥) – China</option>
+        <option value="SGD">SGD ($) – Singapore</option>
+        <option value="AED">AED (د.إ) – UAE</option>
+        <option value="BRL">BRL (R$) – Brazil</option>
+        <option value="ZAR">ZAR (R) – South Africa</option>
+        <option value="SEK">SEK (kr) – Sweden</option>
+        <option value="NOK">NOK (kr) – Norway</option>
+        <option value="KRW">KRW (₩) – South Korea</option>
+        <option value="HKD">HKD ($) – Hong Kong</option>
+        <option value="MXN">MXN ($) – Mexico</option>
+        <option value="NZD">NZD ($) – New Zealand</option>
+        <option value="TWD">TWD (NT$) – Taiwan</option>
+        <option value="THB">THB (฿) – Thailand</option>
+        <option value="RUB">RUB (₽) – Russia</option>
+        <option value="PLN">PLN (zł) – Poland</option>
+        <option value="DKK">DKK (kr) – Denmark</option>
+        <option value="TRY">TRY (₺) – Turkey</option>
+      </select>
+
+      <!-- Yearly Income -->
+      <label for="income">Yearly Income (in selected currency):</label>
+      <input type="number" id="income" name="income" min="0" step="1000" required>
+
+      <!-- Risk Appetite -->
+      <label for="risk">Risk Appetite:</label>
+      <select id="risk" name="risk" required>
+        <option value="">Select your risk level</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <!-- Financial Goals -->
+      <label>Financial Goals:</label>
+      <div class="goal-options">
+        <label><input type="checkbox" name="goals" value="Retirement"> Retirement</label>
+        <label><input type="checkbox" name="goals" value="Passive Income"> Passive Income</label>
+        <label><input type="checkbox" name="goals" value="Buy a House"> Buy a House</label>
+        <label><input type="checkbox" name="goals" value="Wealth Growth"> Wealth Growth</label>
+        <label><input type="checkbox" name="goals" value="Emergency Fund"> Emergency Fund</label>
+        <label><input type="checkbox" name="goals" value="Child's Education"> Child's Education</label>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="submit-btn">Generate Plan</button>
+    </form>
+
+    <!-- Output -->
+    <div id="output" class="output-box"></div>
+
+    <!-- Download -->
+    <button id="download-btn" style="display:none;">Download as PDF</button>
+  </div>
+
+  <!-- Flask-safe JS link -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 720px;
+  margin: auto;
+  background-color: #1e1e1e;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* Labels & Inputs */
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+input[type="number"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  font-size: 1rem;
+}
+
+input[type="number"]::placeholder {
+  color: #aaa;
+}
+
+/* Goals (Checkbox Grid) */
+.goal-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.goal-options label {
+  background-color: #2a2a2a;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.goal-options input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+/* Submit Button */
+.submit-btn {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #005fdd;
+}
+
+/* Output */
+.output-box {
+  display: none;
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #262626;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.output-box h2 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.output-box ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+/* Download Button (Subtle) */
+#download-btn {
+  margin-top: 20px;
+  float: right;
+  background-color: #333;
+  color: #ccc;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: none;
+  transition: background 0.3s ease;
+}
+
+#download-btn:hover {
+  background-color: #555;
+}
